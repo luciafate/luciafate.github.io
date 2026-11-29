@@ -8,14 +8,14 @@ date: 2025-06-26 20:33:00 +0800
 category: culture
 image: "/assets/media/threads/17987062808683624.jpg"
 imageAlt: "Past lives and this life, part 11: why do we want to know who we were in a past life?"
-excerpt: "Finally, let's look at two major stars with intense soul energy: the Seeker (Tan Lang) and the Resolute Star (Qi Sha). The Seeker (core quality: peach blossom) You were…"
+excerpt: "Finally, let's look at three major stars with intense soul energy: the Seeker (Tan Lang), the Resolute Star (Qi Sha), and the Moon (Tai Yin). The Seeker (core quality: peach blossom) You were…"
 readingTime: 3
 series: "past-lives"
 series_title: "Past Lives and This Life"
 seriesOrder: 11
 translation_status: draft
 ---
-Finally, let's look at two major stars with intense soul energy: the Seeker (Tan Lang) and the Resolute Star (Qi Sha).
+Finally, let's look at three major stars with intense soul energy: the Seeker (Tan Lang), the Resolute Star (Qi Sha), and the Moon (Tai Yin).
 The Seeker (core quality: peach blossom)
 You were a wandering performer, a roving poet, an aristocrat's adviser, someone who played at life and then saw through the world.
 Your soul remembers: "Life is for exploring to the fullest."
@@ -25,6 +25,16 @@ The Resolute Star (core quality: sha)
 You were a warrior breaking out alone, a doer in adversity, a lone ranger.
 Your soul remembers: "Stick with your goal to the end."
 You came and went alone, never spoke of hardship, swallowed your pain yourself, and never wavered from a goal once you'd set it. Resolute and decisive, carrying everything yourself, with a silent, steadfast devotion to responsibility. You didn't need to be understood, and never explained much
+
+The Moon (Tai Yin) (core quality: fu)
+
+You are a gentle yet steadfast guardian, sensitive to the nuances of emotion—soft on the outside, strong within, graceful and considerate.
+
+Your soul remembers: “Only through deep care can we truly connect with others.”
+
+In your past life, you were skilled at listening and tending to others’ emotions, always able to sense their needs before they put them into words.
+
+Beneath your gentle exterior lay an unwavering steadiness. You tended to watch over others quietly from the background, supporting those around you with quiet strength.
 
 Why do we want so much to know who we were in a past life?
 

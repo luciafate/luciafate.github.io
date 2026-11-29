@@ -27,29 +27,18 @@ EP2 | "Finding a replacement" is "the ancients' version of a public safety campa
 EP3 | Hanged ghosts, and repaying kindness and taking revenge "in the exam hall"
 <https://bit.ly/4oq2AxB>
 
-Part 2: Soul Time Machine (past lives, reincarnation, death). This section explores the ultimate mysteries of life, perfect for late-night philosophical thinking. (in Chinese)
-Past Lives and This Life ①: when science meets reincarnation
-<https://bit.ly/4p9wTtu>
-Past Lives and This Life ②: is packing up a soul really this hard?
-<https://bit.ly/49IXkBp>
-Past Lives and This Life ③: can you reincarnate instantly? Relativity says no
-<https://bit.ly/4oo7ZFg>
-Past Lives and This Life ④: how does a soul find its next "home"?
-<https://pse.is/8dyq3t>
-Past Lives and This Life ⑤: the challenge of writing a soul into a new brain
-<https://pse.is/8dyq8q>
-Past Lives and This Life ⑥: the only solution for a soul's reincarnation?
-<https://pse.is/8dyqfq>
-Past Lives and This Life ⑦: is reincarnation a psychological phenomenon or real memory?
-<https://pse.is/8dyqj9>
-Past Lives and This Life ⑧: your past-life memories are hidden in the Palace of Inner Life and Fortune
-<https://pse.is/8dyqqk>
-Past Lives and This Life ⑨: your past-life identity revealed (look at the major star in the Palace of Inner Life and Fortune)
-<https://pse.is/8dyqse>
-Past Lives and This Life ⑩: the Palace of Inner Life and Fortune reveals your soul's profession
-<https://pse.is/8dyqyq>
-Past Lives and This Life ⑪: why do we want to know our past lives?
-<https://pse.is/8dyr3e>
+Part 2: Soul Time Machine (past lives, reincarnation, death). This section explores the ultimate mysteries of life, perfect for late-night philosophical thinking.
+[Past Lives and This Life ①: when science meets reincarnation]({{ '/en/articles/threads-168/' | relative_url }})
+[Past Lives and This Life ②: is packing up a soul really this hard?]({{ '/en/articles/threads-167/' | relative_url }})
+[Past Lives and This Life ③: can you reincarnate instantly? Relativity says no]({{ '/en/articles/threads-166/' | relative_url }})
+[Past Lives and This Life ④: how does a soul find its next "home"?]({{ '/en/articles/threads-165/' | relative_url }})
+[Past Lives and This Life ⑤: the challenge of writing a soul into a new brain]({{ '/en/articles/threads-164/' | relative_url }})
+[Past Lives and This Life ⑥: the only solution for a soul's reincarnation?]({{ '/en/articles/threads-163/' | relative_url }})
+[Past Lives and This Life ⑦: is reincarnation a psychological phenomenon or real memory?]({{ '/en/articles/threads-162/' | relative_url }})
+[Past Lives and This Life ⑧: your past-life memories are hidden in the Palace of Inner Life and Fortune]({{ '/en/articles/threads-161/' | relative_url }})
+[Past Lives and This Life ⑨: your past-life identity revealed (look at the major star in the Palace of Inner Life and Fortune)]({{ '/en/articles/threads-160/' | relative_url }})
+[Past Lives and This Life ⑩: the Palace of Inner Life and Fortune reveals your soul's profession]({{ '/en/articles/threads-159/' | relative_url }})
+[Past Lives and This Life ⑪: why do we want to know our past lives?]({{ '/en/articles/threads-158/' | relative_url }})
 
 Talking About Death Well ① to ⑤: understanding death, from science and philosophy to Zi Wei Dou Shu (in Chinese)
 ① <https://pse.is/8dyr8z>
@@ -77,7 +66,7 @@ Sexual Orientation ③: Sha stars and Hua Ji in the chart, and the distance from
 <https://pse.is/8dys42>
 
 👽 Bonus | Unsolved Mysteries (aliens)
-[Is a Comet an Alien Ship? A Harvard Professor and the Logic and Romance of the Strategist Star]({{ '/en/articles/threads-069/' | relative_url }})
+[Is a Comet an Alien Ship? A Harvard Professor and the Logic and Romance of the Strategist (Tian Ji) Star]({{ '/en/articles/threads-069/' | relative_url }})
 
 <div class="post-media-gallery">
 
