@@ -19,13 +19,10 @@ Part 1: Bureau of Paranormal Countermeasures (meeting ghosts, guarding against g
 [Who Sees Ghosts Easily? The Zi Wei Dou Shu Chart Combinations of a "Spiritually Sensitive Constitution"]({{ '/en/articles/threads-205/' | relative_url }})
 [What If You Have a Spiritually Sensitive Constitution? 5 Ways to "Guard Against Ghosts Scientifically"]({{ '/en/articles/threads-203/' | relative_url }})
 [What Mantra Should You Chant When You Meet a Ghost?]({{ '/en/articles/threads-113/' | relative_url }}) Taught by Master Xuanzang himself (if it doesn't work, take it up with him)
-[Ghost Month Chat Room | Talking of Ghosts While Picking Lice × Zi Wei Dou Shu] (in Chinese)
-EP1 | Where do ghosts come from? The three hun and seven po souls
-<https://bit.ly/3M54eqQ>
-EP2 | "Finding a replacement" is "the ancients' version of a public safety campaign"
-<https://bit.ly/484yACn>
-EP3 | Hanged ghosts, and repaying kindness and taking revenge "in the exam hall"
-<https://bit.ly/4oq2AxB>
+[Ghost Month Chat Room | Talking of Ghosts While Picking Lice × Zi Wei Dou Shu]
+[EP1 | Where do ghosts come from? The three hun and seven po souls]({{ '/en/articles/threads-121/' | relative_url }})
+[EP2 | "Finding a replacement" is "the ancients' version of a public safety campaign"]({{ '/en/articles/threads-120/' | relative_url }})
+[EP3 | Hanged ghosts, and repaying kindness and taking revenge "in the exam hall"]({{ '/en/articles/threads-119/' | relative_url }})
 
 Part 2: Soul Time Machine (past lives, reincarnation, death). This section explores the ultimate mysteries of life, perfect for late-night philosophical thinking.
 [Past Lives and This Life ①: when science meets reincarnation]({{ '/en/articles/threads-168/' | relative_url }})
@@ -40,12 +37,12 @@ Part 2: Soul Time Machine (past lives, reincarnation, death). This section explo
 [Past Lives and This Life ⑩: the Palace of Inner Life and Fortune reveals your soul's profession]({{ '/en/articles/threads-159/' | relative_url }})
 [Past Lives and This Life ⑪: why do we want to know our past lives?]({{ '/en/articles/threads-158/' | relative_url }})
 
-Talking About Death Well ① to ⑤: understanding death, from science and philosophy to Zi Wei Dou Shu (in Chinese)
-① <https://pse.is/8dyr8z>
-② <https://pse.is/8dyrdz>
-③ <https://pse.is/8dyrln>
-④ <https://pse.is/8dyrp3>
-⑤ <https://pse.is/8dyrs4>
+Talking About Death Well ① to ⑤: understanding death, from science and philosophy to Zi Wei Dou Shu
+[①]({{ '/en/articles/threads-146/' | relative_url }})
+[②]({{ '/en/articles/threads-145/' | relative_url }})
+[③]({{ '/en/articles/threads-144/' | relative_url }})
+[④]({{ '/en/articles/threads-143/' | relative_url }})
+[⑤]({{ '/en/articles/threads-142/' | relative_url }})
 
 Part 3: Late-Night Adult Channel (sex, desire, sexual orientation). This section covers "sex," a topic rarely seen in Zi Wei Dou Shu, combining science and the chart; very unusual.
 Good Sex Is Happiness ①: your chart hides the switch to sexual happiness (in Chinese)
