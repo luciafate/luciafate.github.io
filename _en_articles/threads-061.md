@@ -45,22 +45,15 @@ Talking About Death Well ① to ⑤: understanding death, from science and philo
 [⑤]({{ '/en/articles/threads-142/' | relative_url }})
 
 Part 3: Late-Night Adult Channel (sex, desire, sexual orientation). This section covers "sex," a topic rarely seen in Zi Wei Dou Shu, combining science and the chart; very unusual.
-Good Sex Is Happiness ①: your chart hides the switch to sexual happiness (in Chinese)
-<https://pse.is/8dys8t>
-Good Sex Is Happiness ②: Zi Wei Dou Shu reads your erogenous zones (in Chinese)
-<https://pse.is/8dysbj>
-Good Sex Is Happiness ③: unlocking the body's hot zones of intimacy (in Chinese)
-<https://pse.is/8dysdp>
-Good Sex Is Happiness ④: a scientific map of erogenous zones (in Chinese)
-<https://pse.is/8dysge>
+[Good Sex Is Happiness ①: your chart hides the switch to sexual happiness]({{ '/en/articles/threads-135/' | relative_url }})
+[Good Sex Is Happiness ②: Zi Wei Dou Shu reads your erogenous zones]({{ '/en/articles/threads-134/' | relative_url }})
+[Good Sex Is Happiness ③: unlocking the body's hot zones of intimacy]({{ '/en/articles/threads-133/' | relative_url }})
+[Good Sex Is Happiness ④: a scientific map of erogenous zones]({{ '/en/articles/threads-132/' | relative_url }})
 [The Palace of Children and Creation × "Food and Sex Are Human Nature" × Bon Appétit, Your Majesty]({{ '/en/articles/threads-101/' | relative_url }})
 
-Sexual Orientation ①: are gay people led astray, or is it factory settings? (in Chinese)
-<https://pse.is/8dyry8>
-Sexual Orientation ②: a femboy isn't a pervert; it's your fantasy side quest (in Chinese)
-<https://pse.is/8dys2a>
-Sexual Orientation ③: Sha stars and Hua Ji in the chart, and the distance from worldly norms (in Chinese)
-<https://pse.is/8dys42>
+[Sexual Orientation ①: are gay people led astray, or is it factory settings?]({{ '/en/articles/threads-138/' | relative_url }})
+[Sexual Orientation ②: a femboy isn't a pervert; it's your fantasy side quest]({{ '/en/articles/threads-137/' | relative_url }})
+[Sexual Orientation ③: Sha stars and Hua Ji in the chart, and the distance from worldly norms]({{ '/en/articles/threads-136/' | relative_url }})
 
 👽 Bonus | Unsolved Mysteries (aliens)
 [Is a Comet an Alien Ship? A Harvard Professor and the Logic and Romance of the Strategist (Tian Ji) Star]({{ '/en/articles/threads-069/' | relative_url }})

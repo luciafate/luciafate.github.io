@@ -16,7 +16,7 @@ seriesOrder: 5
 translation_status: draft
 ---
 🔸Signs of a death in the family
-If the person's Children–Home palaces in the timing charts have minor miscellaneous stars such as Tian Ku, Sang Men and Diao Ke, and death signals also appear in the positions of other family members in the chart (such as the Palace of Parents, the Palace of Siblings, the Children–Home axis, or the Sun (Tai Yang) and the Moon (Tai Yin) meeting Sha stars and Hua Ji), it's very likely a death in the family, not the person themself.
+If the person's Children–Home palaces in the timing charts have minor miscellaneous stars such as Tian Ku, Sang Men and Diao Ke, and death signals also appear in the positions of other family members in the chart (such as the Palace of Parents and Elders, the Palace of Siblings, the Children–Home axis, or the Sun (Tai Yang) and the Moon (Tai Yin) meeting Sha stars and Hua Ji), it's very likely a death in the family, not the person themself.
 
 🔸Judging death risk also depends on the environment
 The geographical, medical and social-resource conditions where the person lives also have a huge influence. For example, with the same risk in the chart, if the person is in Taiwan at the time, with its well-developed medical resources, versus in a war zone or a medically underdeveloped area, the outcome of life or death may be completely different. (Think of the Big S incident: if she had been in Taiwan at the time, the result might have been different)
