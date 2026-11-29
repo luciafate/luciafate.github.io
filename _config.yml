@@ -25,6 +25,23 @@ defaults:
       type: posts
     values:
       layout: post
+  # Keep shared download pages usable while omitting them from the sitemap.
+  - scope:
+      path: "gift"
+    values:
+      sitemap: false
+  - scope:
+      path: "course"
+    values:
+      sitemap: false
+  - scope:
+      path: "files"
+    values:
+      sitemap: false
+  - scope:
+      path: "assets/downloads"
+    values:
+      sitemap: false
 
 # 六大文章主分類，順序不得自行更改
 categories_order:
@@ -55,3 +72,12 @@ exclude:
   - post-template.md
   - Gemfile
   - Gemfile.lock
+  # Repository instructions and duplicate working copies are not site content.
+  - "README*"
+  - "**/README*"
+  - "上傳說明.txt"
+  - "使用說明.txt"
+  - "預覽"
+  - "網站更新檔"
+  - "_layouts/assets"
+  - "_layouts/_posts"

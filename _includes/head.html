@@ -1,8 +1,26 @@
 {% assign lang_key = page.lang | default: 'zh' %}{% assign t = site.data.i18n[lang_key] %}
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>{% if page.title %}{{ page.title }}｜{% endif %}{{ t.site_title }}</title>
-<meta name="description" content="{% if page.excerpt and page.excerpt != empty %}{{ page.excerpt | strip_html | strip_newlines | truncate: 120 | escape }}{% elsif page.description %}{{ page.description | escape }}{% else %}{{ site.description | escape }}{% endif %}">
+{% capture meta_title %}{% if page.title %}{{ page.title }}｜{% endif %}{{ t.site_title }}{% endcapture %}
+{% if page.excerpt and page.excerpt != empty %}{% assign meta_description = page.excerpt | strip_html | strip_newlines | truncate: 120 %}{% elsif page.description %}{% assign meta_description = page.description %}{% else %}{% assign meta_description = site.description %}{% endif %}
+<title>{{ meta_title | escape }}</title>
+<meta name="description" content="{{ meta_description | escape }}">
+<link rel="canonical" href="{{ page.url | absolute_url | escape }}">
+<meta property="og:site_name" content="{{ t.site_title | escape }}">
+<meta property="og:title" content="{{ meta_title | escape }}">
+<meta property="og:description" content="{{ meta_description | escape }}">
+<meta property="og:url" content="{{ page.url | absolute_url | escape }}">
+{% if lang_key == 'en' %}<meta property="og:locale" content="en_US">{% else %}<meta property="og:locale" content="zh_TW">{% endif %}
+{% if page.layout == 'post' or page.layout == 'en-article' %}<meta property="og:type" content="article">
+{% if page.date %}<meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">{% endif %}{% else %}<meta property="og:type" content="website">{% endif %}
+{% assign share_image = page.image | default: site.social_image %}
+{% if share_image and share_image != empty %}<meta property="og:image" content="{{ share_image | absolute_url | escape }}">
+<meta property="og:image:alt" content="{{ page.imageAlt | default: page.title | escape }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{{ share_image | absolute_url | escape }}">
+<meta name="twitter:image:alt" content="{{ page.imageAlt | default: page.title | escape }}">{% else %}<meta name="twitter:card" content="summary">{% endif %}
+<meta name="twitter:title" content="{{ meta_title | escape }}">
+<meta name="twitter:description" content="{{ meta_description | escape }}">
 {% if page.ref %}{% assign versions = site.pages | where: "ref", page.ref %}{% for v in versions %}{% assign vt = site.data.i18n[v.lang] %}
 <link rel="alternate" hreflang="{{ vt.hreflang }}" href="{{ v.url | absolute_url }}">{% if v.lang == 'zh' %}
 <link rel="alternate" hreflang="x-default" href="{{ v.url | absolute_url }}">{% endif %}{% endfor %}{% endif %}
