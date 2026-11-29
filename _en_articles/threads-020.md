@@ -81,9 +81,9 @@ Are you making choices that make you less likely to lose money?
 Wealth luck has never been waiting for gifts to fall from the sky.
 It's whether you're ready.
 
-Further reading (in Chinese):
-1.	The money personalities of the 14 major stars [Destined to be broke? Can the chart show it? Just Keep Buying + Zi Wei Dou Shu teach you how to really get rich]: <https://pse.is/8vf88t>
+Further reading:
+1\.	The money personalities of the 14 major stars: [Destined to Be Broke? Can the Chart Show It? Just Keep Buying + Zi Wei Dou Shu Teach You How to Really Get Rich]({{ '/en/articles/threads-080/' | relative_url }})
 
-2.	Ways to boost your luck with the 14 major stars [5 secrets to having good luck ① to ⑥]: <https://pse.is/8vf9b7>
+2\.	Ways to boost your luck with the 14 major stars [5 secrets to having good luck ① to ⑥] (in Chinese): <https://pse.is/8vf9b7>
 
 What's piled up in the east-northeast corner of your home right now? Be honest...

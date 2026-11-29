@@ -46,7 +46,7 @@ Checking the natal Parents–Body axis at the same time, it's the Wu Qu–Qi Sha
 (It matches all the combinations of traffic-risk stars and palaces taught above; the ten-year Tuo Luo is in the Palace of Body and Health, and Qing Yang adds to the Palace of Children and Creation: full of Sha stars and Hua Ji.)
 
 These combinations alone are enough that the chart owner must be reminded to be very careful about safety when out, especially traffic safety.
-Although the ten-year Money–Inner Life axis has Tian Tong–Tian Liang, which could have offered protection, a way out of trouble and a buffer, unfortunately Di Kong and Di Jie face it from across the axis.
+Although the ten-year Money–Inner Life axis has Tian Tong–Tian Liang, which could have offered protection, a way out of trouble and a buffer, unfortunately Di Kong and Di Jie (Kong Jie) face it from across the axis.
 
 Pinpointing the time
 Whenever the period runs through Ding, Ji, Gui, Jia or Geng, it makes the axis of the ten-year Parents–Body overlapping the natal Siblings–Friends (Tian Xiang with Wen Chang and Wen Qu – Zi Wei–Po Jun with Ling Xing) even worse.

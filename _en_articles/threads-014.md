@@ -80,7 +80,7 @@ but about this: the limiting conditions that originally held you back have, for 
 
 Not all the walls have disappeared; an opening has "temporarily" appeared in the wall.
 
-1. Physical timing
+1\. Physical timing
 The easiest to understand is physical timing.
 Farmers know sowing has its seasons.
 Sailors know they must respect the wind and the tides.
@@ -94,7 +94,7 @@ Miss one, and you have to wait for the next round.
 This kind of timing is the simplest, because it's almost entirely the objective conditions themselves.
 If the time hasn't come, it just won't work.
 
-2. Structural timing
+2\. Structural timing
 Most important timing in life isn't as simple as the physical kind; it's about structural conditions.
 Starting a business, pushing a reform, publishing a theory, launching a product:
 what really matters is whether the market, institutions, technology, public opinion and resources happen to line up at a certain point in time.
@@ -105,7 +105,7 @@ The same product, launched too early, and the market isn't mature yet;
 launched too late, and you're just following others, picking up the leftovers.
 None of these are problems of ability; the structural conditions just aren't in place yet.
 
-3. Psychological timing
+3\. Psychological timing
 There's another kind that's easily overlooked, called psychological timing.
 Some things could objectively be done already, but you yourself just can't do them yet.
 Perhaps because your identity hasn't shifted yet.
@@ -177,24 +177,24 @@ but keeping you from wasting your effort at points in time when nothing can be m
 5\. So how do you know the "right timing" has arrived?
 There's no 100% method, but there are five indicators to watch.
 
-1. The same action suddenly meets less resistance
+1\. The same action suddenly meets less resistance
 Before, no matter how you pushed, nothing moved;
 now you just mention it lightly, and the response or success rate goes up.
 
-2. Conditions that were scattered start to converge
+2\. Conditions that were scattered start to converge
 Resources, connections, demand, technology and psychological readiness were scattered before;
 now they're slowly gathering in the same direction.
 
-3. The cost of not acting begins to exceed the cost of acting
+3\. The cost of not acting begins to exceed the cost of acting
 Much timing isn't "acting is safer,"
 but "if I don't act now, I'll really miss it."
 
-4. You're no longer holding on by willpower alone
+4\. You're no longer holding on by willpower alone
 If something can only be pushed forward by burning willpower, it usually means the time hasn't truly come.
 When the more right timing comes, you may not feel it's easy,
 but you'll feel there's something to push against.
 
-5. Small-scale tests start to get echoes
+5\. Small-scale tests start to get echoes
 The right timing usually doesn't come from inspiration; you throw a small stone first, and the ripples are different:
 the market responds,
 the other person answers,
@@ -250,11 +250,11 @@ if the future leans toward a mix of good and bad, it doesn't mean you can't act;
 if the future leans toward obstruction, it means forcing your way through is costly, and rather than charging blindly, it's better to lie low first, prepare and build up the conditions.
 
 Looked at in the timing charts, there are roughly three situations.
-1. The opening type: the door isn't locked; push and it moves
+1\. The opening type: the door isn't locked; push and it moves
 The related palaces show clear auspicious transformations, with very few Sha stars or Hua Ji. This doesn't mean you can lie back and wait to win; it's reminding you that the right timing is about to arrive, so lay your plans early.
 During this period, the cost of acting is low and the leverage is high. You don't need to crash into walls; just put your strength where it counts, and you'll get twice the result for half the effort.
 
-2. The mixed type: it can be done, but not necessarily beautifully
+2\. The mixed type: it can be done, but not necessarily beautifully
 There's Hua Lu, Hua Quan and Hua Ke, and also Sha stars and Hua Ji. This is the most common situation.
 It means things can move forward, but with pressure, entanglement or a price.
 For example, you get promoted, but the pressure along the way is enormous;
@@ -262,7 +262,7 @@ you make money, but your expenses are huge too;
 there's an opportunity to partner, but the relationship easily becomes unbalanced.
 The key here isn't to retreat, but to calculate the cost carefully, manage risk and set a stop-loss.
 
-3. The obstruction type: don't waste your bullets
+3\. The obstruction type: don't waste your bullets
 The related palaces are heavy with Sha stars and Hua Ji, support is lacking, and there may be no Hua Lu, Hua Quan or Hua Ke at all.
 This doesn't forbid you from acting; it reminds you that fighting hard now is extremely costly.
 At points in time when nothing can be pushed forward, rather than burning resources in a hard fight, it's better to lie low: conserve your strength, shore up your weak spots, and wait for the situation to loosen.

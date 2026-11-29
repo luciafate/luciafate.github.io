@@ -1,13 +1,13 @@
 ---
 layout: en-article
 lang: en
-title: "Physics Says Force in the Wrong Direction Does Zero Work. Zi Wei Dou Shu Calls It Kong Jie."
+title: "Physics Says Force in the Wrong Direction Does Zero Work. Zi Wei Dou Shu Calls It Di Kong and Di Jie (Kong Jie)."
 zh_url: /articles/threads-176/
 permalink: /en/articles/threads-176/
 date: 2025-05-23 19:30:00 +0800
 category: learn
 image: "/assets/media/threads/18076107124895296.jpg"
-imageAlt: "Physics says force in the wrong direction does zero work; Zi Wei Dou Shu calls it Kong Jie"
+imageAlt: "Physics says force in the wrong direction does zero work; Zi Wei Dou Shu calls it Di Kong and Di Jie (Kong Jie)"
 excerpt: "In middle school physics we learned this: when you apply a force F to an object and it moves a distance d in some direction, you have done \"work.\" But if the angle…"
 readingTime: 4
 translation_status: draft
@@ -25,7 +25,7 @@ You might pour yourself into a relationship, only to hear, "We're just not right
 It isn't that you didn't try.
 It's that your effort wasn't aimed in the direction it needed to go.
 
-✅ In Zi Wei Dou Shu, the stars that leave you feeling you've been busy for nothing are Kong Jie: the pair Di Kong and Di Jie.
+✅ In Zi Wei Dou Shu, the stars that leave you feeling you've been busy for nothing are Di Kong and Di Jie (Kong Jie).
 Kong Jie keep the stars around them from exerting their strength, yet they are also genuinely able to restrain the Sha stars.
 Kong Jie make the whole palace an ineffective environment. Whatever stars sit in that palace, however strong, cannot take effect in that area of life.
 Even if the stars in the palace are excellent, and the timing cycles bring Hua Lu, Hua Quan and Hua Ke, as long as Kong Jie are there, all that potential lands as if on barren ground: highly capable, with nowhere to put it to use.

@@ -93,19 +93,19 @@ As time and circumstances move on, your daily routine, diet, sleep, stress level
 And these "accumulated results" are often also reflected in changes on the Parents–Body, Self–Outer World and Siblings–Friends axes of the timing charts.
 
 When reading a chart, if you see the following signs, pay attention to mental state:
-1. Signs of heredity already present in the natal chart: if, on the Self–Outer World, Parents–Body or Money–Inner Life axes of the natal chart, there are restless or ruminative stars (such as the Strategist (Tian Ji), Wen Chang, Wen Qu or the Seeker (Tan Lang)) or stars belonging to Water, meeting too many Sha stars and Hua Ji.
+1\. Signs of heredity already present in the natal chart: if, on the Self–Outer World, Parents–Body or Money–Inner Life axes of the natal chart, there are restless or ruminative stars (such as the Strategist (Tian Ji), Wen Chang, Wen Qu or the Seeker (Tan Lang)) or stars belonging to Water, meeting too many Sha stars and Hua Ji.
 
-2. Supporting evidence from tai er ming (胎兒命): after judging that there are signs of heredity, I also look at tai er ming, though I don't say this aloud, to spare parents unnecessary self-blame.
+2\. Supporting evidence from tai er ming (胎兒命): after judging that there are signs of heredity, I also look at tai er ming, though I don't say this aloud, to spare parents unnecessary self-blame.
 
-3. Signs of heredity on the father's or mother's side: look at the paternal and maternal sides by starting from the parents' palaces (treating them as the focal point, li tai ji).
+3\. Signs of heredity on the father's or mother's side: look at the paternal and maternal sides by starting from the parents' palaces (treating them as the focal point, li tai ji).
 
-4. Hidden combinations: which palaces the Self–Outer World, Parents–Body and Money–Inner Life axes are secretly combined with.
+4\. Hidden combinations: which palaces the Self–Outer World, Parents–Body and Money–Inner Life axes are secretly combined with.
 
-5. The Wu and Wei positions, which represent the head.
+5\. The Wu and Wei positions, which represent the head.
 
-6. A skilled practitioner will trace Hua Ji backward to find the cause.
+6\. A skilled practitioner will trace Hua Ji backward to find the cause.
 
-7. Sha stars and Hua Ji added in the timing cycles triggering illness: for some people in early and middle adulthood, multiple pressures from lifestyle, work and finances may become triggering or worsening factors, leading to schizophrenia or mental illness.
+7\. Sha stars and Hua Ji added in the timing cycles triggering illness: for some people in early and middle adulthood, multiple pressures from lifestyle, work and finances may become triggering or worsening factors, leading to schizophrenia or mental illness.
 
 ║ Psychology: self-compassion
 Admitting you feel inferior isn't admitting you've failed.

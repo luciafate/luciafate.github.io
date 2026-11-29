@@ -122,23 +122,23 @@ how do your personality, the setting you're in, and the timing you're in pull on
 And this is exactly the real strength of Zi Wei Dou Shu.
 
 It does four things at once, and does them within "the same framework":
-1. Weighting of personality
+1\. Weighting of personality
 Not simply putting on labels, but describing your relatively stable inner tendencies.
 What do you care about most: a sense of position, control of resources, attachment in relationships, or a sense of security?
 These weightings lead you to make similar choices again and again under different pressures.
 
-2. Situational triggers
+2\. Situational triggers
 The same person shows different faces when triggered in different settings, such as work, love, money and family. Zi Wei Dou Shu lets you see in which setting the same personality tendency is most likely to lose balance under environmental pressure.
 The first two points look at "you as a person"; the last two look at "your relationship with time and environment."
 
-3. Movement through time and space
+3\. Movement through time and space
 Your personality isn't fixed. It is triggered by "stimuli from your environment over time," and keeps being revised and shaped through one life experience after another.
 So different points in time don't just mean the outside situation has changed; rather,
 you × your environment in time produce different patterns of reaction.
 And so what Zi Wei Dou Shu looks at isn't a static, unmoving you, but
 a you that gradually evolves with experience: how you are triggered and amplified under different conditions of time and place, and how you make choices.
 
-4. A narrative aid to decision-making
+4\. A narrative aid to decision-making
 It doesn't just give you a label, or a pile of vague descriptions, but helps you string scattered life experiences into a thread you can understand.
 It takes you from
 "I'm just bad-tempered, unlucky, out of luck"

@@ -43,7 +43,7 @@ The Children–Home axis has Lian Zhen–Tan Lang with Tuo Luo; the Siblings–F
 → Family relationships look harmonious, but there's actually a tendency to sidestep rules and boundaries for the sake of surface harmony.
 The rules of upbringing his mother gave were decided at her discretion and also carried a concern for face; his father was hard, forceful and devoted to the family.
 
-3. Another axis in the natal chart that needs close attention is the Money–Inner Life axis.
+3\. Another axis in the natal chart that needs close attention is the Money–Inner Life axis.
 On the Money–Inner Life axis are Wen Chang and Wen Qu, Ling Xing, Zuo Fu and You Bi, Hong Luan and Tian Xi, and the Sun and the Moon facing each other.
 Add to this that the Palace of Self and Shen Gong are in the same palace, and that both the Self–Outer World and Money–Inner Life axes have strong stars and protective stars: the person is very confident in himself, and quite self-centered.
 The structure of the Money–Inner Life axis makes the person's mental state rather unsettled, and easily disturbed by status, money, peers and other factors.
@@ -59,7 +59,7 @@ This combination in itself carries the nature of legal trouble, and this also st
 The structure mentioned in point 2 above has been hit!
 You can easily run into legal trouble because of money or power.
 
-2. The ten-year Partnership–Daily Focus axis overlaps the natal Siblings–Friends axis, and is secretly combined with the ten-year Children–Home axis, which overlaps the natal Partnership–Daily Focus axis.
+2\. The ten-year Partnership–Daily Focus axis overlaps the natal Siblings–Friends axis, and is secretly combined with the ten-year Children–Home axis, which overlaps the natal Partnership–Daily Focus axis.
 This means that during these ten years, at work, he is easily influenced by friends and his network.
 Tian Xiang with a double Qing Yang: the signs of legal trouble caused by the workplace and his network are very heavy.
 (The natal Siblings–Friends axis is Zi Wei–Po Jun opposite Tian Xiang; among his friends, this gentleman was always the type who cares a great deal about face.)

@@ -93,9 +93,8 @@ which options are automatically kept.
 
 This isn't superstition; it's design.
 
-If you want to understand more deeply "how feng shui works as a tool for designing behavior," this article I wrote last year breaks it down more fully (in Chinese):
-[The Secret of Changing Your Fortune Through Feng Shui, Revealed]
-<https://pse.is/8lxqtr>
+If you want to understand more deeply "how feng shui works as a tool for designing behavior," this article I wrote last year breaks it down more fully:
+[Revealing the Secret of Changing Your Fortune with Feng Shui]({{ '/en/articles/threads-173/' | relative_url }})
 
 <div class="post-media-gallery">
 

@@ -37,11 +37,11 @@ So the next time you hit a setback, don't rush to ask yourself whether you're go
 What you should ask instead is: which field am I in right now? What are the rules of the game here?
 
 To understand a field, you need to understand at least three things:
-1.	Position. A field is made up of different positions. Some positions hold resources; some hold the power to interpret. Often it isn't that you as a person aren't capable, but that the position you're in simply has no standing to speak. People come and go, but positions last; people are often just temporary actors in those positions.
+1\.	Position. A field is made up of different positions. Some positions hold resources; some hold the power to interpret. Often it isn't that you as a person aren't capable, but that the position you're in simply has no standing to speak. People come and go, but positions last; people are often just temporary actors in those positions.
 
-2.	Doxa (self-evident beliefs). This runs deeper than unwritten rules; it's like the air everyone takes for granted in this space. You can't say why, but you just know some things can't be said and some things can't be touched. That instinct of "not daring" usually means you've run into doxa that can't be challenged.
+2\.	Doxa (self-evident beliefs). This runs deeper than unwritten rules; it's like the air everyone takes for granted in this space. You can't say why, but you just know some things can't be said and some things can't be touched. That instinct of "not daring" usually means you've run into doxa that can't be challenged.
 
-3.	Capital and symbolic capital
+3\.	Capital and symbolic capital
 Anything that helps you gain an advantage in a field is called capital. For example, the capital most valued in academia is papers, citation counts, titles and recognition from peers.
 But the top kind isn't money, or even just ability; it's "symbolic capital."
 
