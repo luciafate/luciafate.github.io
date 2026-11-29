@@ -1,0 +1,90 @@
+---
+layout: en-article
+lang: en
+title: "Late-Night X-Files: A Quick Guide to Ghosts, Past Lives, and What Happens in Bed"
+zh_url: /articles/threads-061/
+permalink: /en/articles/threads-061/
+date: 2025-11-27 01:00:00 +0800
+category: culture
+image: "/assets/media/threads/17867359866488030.jpg"
+imageAlt: "Late-night X-files: a quick guide to ghosts, past lives, and what happens in bed"
+excerpt: "A late-night treat. I've been sorting through articles I wrote before, and these are the more \"special\" ones. Some are about ghosts, some about past lives, and some…"
+readingTime: 4
+translation_status: draft
+---
+A late-night treat. I've been sorting through articles I wrote before, and these are the more "special" ones. Some are about ghosts, some about past lives, and some about... what happens in bed (blush).
+The things you'd normally be too shy to ask, I've written about here with "science + Zi Wei Dou Shu." I suggest saving this first, and reading slowly when you can't sleep at night.
+Part 1: Bureau of Paranormal Countermeasures (meeting ghosts, guarding against ghosts, exorcism). This section satisfies everyone's curiosity about "ghosts," along with ghost-guarding tips taught by Master Xuanzang himself.
+[The Truth About Haunted Houses, Analyzed Scientifically]({{ '/en/articles/threads-206/' | relative_url }})
+[Who Sees Ghosts Easily? The Zi Wei Dou Shu Chart Combinations of a "Spiritually Sensitive Constitution"]({{ '/en/articles/threads-205/' | relative_url }})
+[What If You Have a Spiritually Sensitive Constitution? 5 Ways to "Guard Against Ghosts Scientifically"]({{ '/en/articles/threads-203/' | relative_url }})
+[What Mantra Should You Chant When You Meet a Ghost?]({{ '/en/articles/threads-113/' | relative_url }}) Taught by Master Xuanzang himself (if it doesn't work, take it up with him)
+[Ghost Month Chat Room | Talking of Ghosts While Picking Lice × Zi Wei Dou Shu] (in Chinese)
+EP1 | Where do ghosts come from? The three hun and seven po souls
+<https://bit.ly/3M54eqQ>
+EP2 | "Finding a replacement" is "the ancients' version of a public safety campaign"
+<https://bit.ly/484yACn>
+EP3 | Hanged ghosts, and repaying kindness and taking revenge "in the exam hall"
+<https://bit.ly/4oq2AxB>
+
+Part 2: Soul Time Machine (past lives, reincarnation, death). This section explores the ultimate mysteries of life, perfect for late-night philosophical thinking. (in Chinese)
+Past Lives and This Life ①: when science meets reincarnation
+<https://bit.ly/4p9wTtu>
+Past Lives and This Life ②: is packing up a soul really this hard?
+<https://bit.ly/49IXkBp>
+Past Lives and This Life ③: can you reincarnate instantly? Relativity says no
+<https://bit.ly/4oo7ZFg>
+Past Lives and This Life ④: how does a soul find its next "home"?
+<https://pse.is/8dyq3t>
+Past Lives and This Life ⑤: the challenge of writing a soul into a new brain
+<https://pse.is/8dyq8q>
+Past Lives and This Life ⑥: the only solution for a soul's reincarnation?
+<https://pse.is/8dyqfq>
+Past Lives and This Life ⑦: is reincarnation a psychological phenomenon or real memory?
+<https://pse.is/8dyqj9>
+Past Lives and This Life ⑧: your past-life memories are hidden in the Palace of Inner Life and Fortune
+<https://pse.is/8dyqqk>
+Past Lives and This Life ⑨: your past-life identity revealed (look at the major star in the Palace of Inner Life and Fortune)
+<https://pse.is/8dyqse>
+Past Lives and This Life ⑩: the Palace of Inner Life and Fortune reveals your soul's profession
+<https://pse.is/8dyqyq>
+Past Lives and This Life ⑪: why do we want to know our past lives?
+<https://pse.is/8dyr3e>
+
+Talking About Death Well ① to ⑤: understanding death, from science and philosophy to Zi Wei Dou Shu (in Chinese)
+① <https://pse.is/8dyr8z>
+② <https://pse.is/8dyrdz>
+③ <https://pse.is/8dyrln>
+④ <https://pse.is/8dyrp3>
+⑤ <https://pse.is/8dyrs4>
+
+Part 3: Late-Night Adult Channel (sex, desire, sexual orientation). This section covers "sex," a topic rarely seen in Zi Wei Dou Shu, combining science and the chart; very unusual.
+Good Sex Is Happiness ①: your chart hides the switch to sexual happiness (in Chinese)
+<https://pse.is/8dys8t>
+Good Sex Is Happiness ②: Zi Wei Dou Shu reads your erogenous zones (in Chinese)
+<https://pse.is/8dysbj>
+Good Sex Is Happiness ③: unlocking the body's hot zones of intimacy (in Chinese)
+<https://pse.is/8dysdp>
+Good Sex Is Happiness ④: a scientific map of erogenous zones (in Chinese)
+<https://pse.is/8dysge>
+[The Palace of Children and Creation × "Food and Sex Are Human Nature" × Bon Appétit, Your Majesty]({{ '/en/articles/threads-101/' | relative_url }})
+
+Sexual Orientation ①: are gay people led astray, or is it factory settings? (in Chinese)
+<https://pse.is/8dyry8>
+Sexual Orientation ②: a femboy isn't a pervert; it's your fantasy side quest (in Chinese)
+<https://pse.is/8dys2a>
+Sexual Orientation ③: Sha stars and Hua Ji in the chart, and the distance from worldly norms (in Chinese)
+<https://pse.is/8dys42>
+
+👽 Bonus | Unsolved Mysteries (aliens)
+[Is a Comet an Alien Ship? A Harvard Professor and the Logic and Romance of the Strategist Star]({{ '/en/articles/threads-069/' | relative_url }})
+
+<div class="post-media-gallery">
+
+<figure><img src="/assets/media/threads/18153334234414566.jpg" alt="Late-night X-files: a quick guide to ghosts, past lives, and what happens in bed. Original post image" loading="lazy"></figure>
+
+<figure><img src="/assets/media/threads/18105071950727557.jpg" alt="Late-night X-files: a quick guide to ghosts, past lives, and what happens in bed. Original post image" loading="lazy"></figure>
+
+<figure><img src="/assets/media/threads/17936558660984971.jpg" alt="Late-night X-files: a quick guide to ghosts, past lives, and what happens in bed. Original post image" loading="lazy"></figure>
+
+</div>
