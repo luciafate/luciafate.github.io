@@ -1,0 +1,128 @@
+hero:
+  eyebrow: "Learn in English"
+  title: "Start Here: Your First Zi Wei Dou Shu Chart"
+  lead: "New to Imperial Astrology (Zi Wei Dou Shu)? Learn the basic ideas, follow an English reading path, and keep this page handy when a new term appears."
+  primary: "Begin with the introduction"
+  secondary: "Look up a term"
+
+paths:
+  - series: "how-to-read-your-chart"
+    title: "Understand how a chart works"
+    description: "Begin with the system, time and space, palaces and stars. The later parts introduce the Emperor (Zi Wei) through everyday examples."
+  - series: "learn-in-1-minute"
+    title: "Take one palace at a time"
+    description: "Prefer a short read? These four articles introduce Self, Outer World, Siblings, and Friends and Associates."
+
+basics:
+  - title: "Palaces describe the setting"
+    body: "A palace represents an area or setting of life: a relationship, work, money, home, or another context. The whole chart refers to you, including how you experience and respond to other people."
+  - title: "Stars describe what you bring to it"
+    body: "Stars describe tendencies, priorities and habitual ways of responding. A tendency does not automatically mean you have a developed skill, or that a particular outcome must follow."
+  - title: "Time and circumstances matter"
+    body: "Your natal chart provides the starting picture. Timing charts add the attitudes, circumstances and developments of a particular period. Read these layers together with your real situation."
+
+terms:
+  - id: "birth-chart"
+    title: "Natal chart / birth chart"
+    chinese: "本命盤／命盤"
+    body: "A chart constructed from your birth date and time. It is the starting point for reading your inborn tendencies, resources and life challenges."
+  - id: "core-quality"
+    title: "Core quality (hua qi)"
+    chinese: "化氣"
+    body: "A star's core symbolic meaning, used as the starting point for interpretation. For example, the Emperor (Zi Wei) is associated with dignity and standing. Core quality is separate from the Four Transformations below."
+  - id: "timing-charts"
+    title: "Timing charts"
+    chinese: "運限盤"
+    body: "Charts for particular periods, such as ten-year and annual charts. They add the relevant period's attitudes, circumstances and developments; they do not replace the natal chart altogether."
+  - id: "sha-stars"
+    title: "Sha stars"
+    chinese: "煞星"
+    body: "The four Sha stars are Qing Yang, Tuo Luo, Huo Xing and Ling Xing. They describe raw emotional forces and drives. Their effects depend on the chart and context; the name is not a label of good or bad character."
+  - id: "empty-palace"
+    title: "Empty palace"
+    chinese: "空宮"
+    body: "A palace containing none of the fourteen major stars. Other stars may still be present, and the opposite palace still matters. It does not mean that this part of life is missing."
+  - id: "stems-branches"
+    title: "Heavenly Stems and Earthly Branches"
+    chinese: "天干地支"
+    body: "Cyclical labels used for time and position. The twelve Earthly Branches, such as Zi and Wu, label chart positions; they are different from palace names such as Self or Money Management. Heavenly Stems activate the Four Transformations at the relevant chart level."
+
+palaces:
+  - key: p_self
+    chinese: "命宮"
+    body: "Your fundamental personality, values and habitual responses, which you bring into the other areas of life."
+  - key: p_siblings
+    chinese: "兄弟宮"
+    body: "Your relationship with siblings of your own gender; also your mother as you experience her."
+  - key: p_love
+    chinese: "夫妻宮"
+    body: "Your attitudes and values in intimate relationships, partner preferences, and how you want to relate to and be treated by a partner."
+  - key: p_children
+    chinese: "子女宮"
+    body: "Your attitudes toward children and parenting, creations and pets, and experiences of pleasure and intimacy."
+  - key: p_money
+    chinese: "財帛宮"
+    body: "How you handle, earn, spend and exchange money and resources; it is not simply a total of your assets."
+  - key: p_body
+    chinese: "疾厄宮"
+    body: "Your inherited physical traits, how you use your body, and health-related tendencies."
+  - key: p_outer
+    chinese: "遷移宮"
+    body: "How you present yourself in the wider world, how others perceive you, and the inner thinking behind that expression."
+  - key: p_friends
+    chinese: "僕役宮"
+    body: "Your attitudes and interactions with friends, colleagues, peers, clients and collaborators."
+  - key: p_daily
+    chinese: "官祿宮"
+    body: "Your daily focus and approach to work and responsibilities. Depending on your life stage, this can include studies or caring for a household."
+  - key: p_home
+    chinese: "田宅宮"
+    body: "Your attitudes toward home, family relationships, family background, living space and property."
+  - key: p_inner
+    chinese: "福德宮"
+    body: "Your inner mental state and values, including the standards you use to judge whether an exchange is worthwhile."
+  - key: p_parents
+    chinese: "父母宮"
+    body: "Your experience of your father and elders, family upbringing, inherited background and institutions such as government."
+
+stars:
+  - {key: star_zi_wei, chinese: "紫微", pinyin: "Zi Wei"}
+  - {key: star_tian_ji, chinese: "天機", pinyin: "Tian Ji"}
+  - {key: star_tai_yang, chinese: "太陽", pinyin: "Tai Yang"}
+  - {key: star_wu_qu, chinese: "武曲", pinyin: "Wu Qu"}
+  - {key: star_tian_tong, chinese: "天同", pinyin: "Tian Tong"}
+  - {key: star_lian_zhen, chinese: "廉貞", pinyin: "Lian Zhen"}
+  - {key: star_tian_fu, chinese: "天府", pinyin: "Tian Fu"}
+  - {key: star_tai_yin, chinese: "太陰", pinyin: "Tai Yin"}
+  - {key: star_tan_lang, chinese: "貪狼", pinyin: "Tan Lang"}
+  - {key: star_ju_men, chinese: "巨門", pinyin: "Ju Men"}
+  - {key: star_tian_xiang, chinese: "天相", pinyin: "Tian Xiang"}
+  - {key: star_tian_liang, chinese: "天梁", pinyin: "Tian Liang"}
+  - {key: star_qi_sha, chinese: "七殺", pinyin: "Qi Sha"}
+  - {key: star_po_jun, chinese: "破軍", pinyin: "Po Jun"}
+
+transformations:
+  - name: "Hua Lu"
+    chinese: "化祿"
+    label: "Gain or increase"
+    body: "Something is added or obtained. What is gained depends on the star and palace; it is not automatically financial gain."
+  - name: "Hua Quan"
+    chinese: "化權"
+    label: "Control"
+    body: "Taking control or seeking greater control. Read the star and palace to understand what is being controlled."
+  - name: "Hua Ke"
+    chinese: "化科"
+    label: "Visibility"
+    body: "Something becomes visible, expressed or recognized."
+  - name: "Hua Ji"
+    chinese: "化忌"
+    label: "A gap or unmet need"
+    body: "A gap or need that draws attention and supplies motivation. Its expression depends on the star, palace and wider chart; it is not a fixed prediction of disaster."
+
+axes:
+  - {label: "Self–Outer World", first: p_self, second: p_outer}
+  - {label: "Siblings–Friends", first: p_siblings, second: p_friends}
+  - {label: "Partnership–Daily Focus", first: p_love, second: p_daily}
+  - {label: "Children–Home", first: p_children, second: p_home}
+  - {label: "Money–Inner Life", first: p_money, second: p_inner}
+  - {label: "Parents–Body", first: p_parents, second: p_body}

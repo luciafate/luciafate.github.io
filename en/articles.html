@@ -15,6 +15,11 @@ description: "English translations of Lucia's articles on Imperial Astrology (Zi
     <p class="lang-notice">Browse {{ enArticles.size }} English translations of Lucia's original Chinese articles.</p>
   </div>
 
+  <p class="en-listing-help">New to Zi Wei Dou Shu? <a href="{{ '/en/start-here.html' | relative_url }}">Start with the English guide and suggested reading paths</a>.</p>
+  <nav class="en-category-jump" aria-label="Article categories">
+    {% for c in site.categories_order %}{% assign category_count = enArticles | where: 'category', c.key | size %}{% if category_count > 0 %}{% assign catEn = site.data.en.categories[c.key] %}<a href="#{{ c.key }}">{{ catEn.label }} ({{ category_count }})</a>{% endif %}{% endfor %}
+  </nav>
+
   {% for c in site.categories_order %}
   {% assign catArticles = enArticles | where: "category", c.key %}
   {% if catArticles.size > 0 %}

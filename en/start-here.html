@@ -1,0 +1,111 @@
+---
+lang: en
+layout: default
+permalink: /en/start-here.html
+title: "Start Here"
+description: "Begin learning Imperial Astrology (Zi Wei Dou Shu) in English: a reading path and a guide to palaces, stars, the Four Transformations and timing charts."
+---
+{% assign guide = site.data.en['start-here'] %}
+{% assign terms = site.data.en.terms %}
+{% assign settings = site.data['site-settings'] %}
+<div class="wrap en-start-page">
+  <section class="en-start-hero">
+    <p class="eyebrow">{{ guide.hero.eyebrow }}</p>
+    <h1>{{ guide.hero.title }}</h1>
+    <p class="lead">{{ guide.hero.lead }}</p>
+    <div class="hero-ctas">
+      <a class="btn btn-primary" href="{{ '/en/articles/threads-083/' | relative_url }}">{{ guide.hero.primary }}</a>
+      <a class="btn btn-ghost" href="#key-terms">{{ guide.hero.secondary }}</a>
+    </div>
+    <p class="lang-notice">The articles are in English. Embedded videos and the charting apps linked in the introductory series are in Chinese.</p>
+  </section>
+
+  <nav class="en-guide-jump" aria-label="On this page">
+    <a href="#reading-path">Reading paths</a>
+    <a href="#key-terms">Key terms</a>
+    <a href="#palaces">12 palaces</a>
+    <a href="#star-names">Star names</a>
+    <a href="#four-transformations">Four Transformations</a>
+    <a href="#opposite-palaces">Opposite palaces</a>
+  </nav>
+
+  <section class="en-guide-section" aria-labelledby="basics-title">
+    <p class="eyebrow">The starting idea</p>
+    <h2 id="basics-title">Person + environment + timing</h2>
+    <div class="en-basics-grid">
+      {% for item in guide.basics %}<article class="en-basic-card"><h3>{{ item.title }}</h3><p>{{ item.body }}</p></article>{% endfor %}
+    </div>
+    <div class="en-chart-note">
+      <h3>Do I need my chart before I start?</h3>
+      <p>You can read the introductory articles first. A personal chart is constructed from your birth date and time. If your birth time is uncertain, keep that uncertainty in mind when you come to interpret it.</p>
+      <p>For help with a personal question, see the <a href="{{ '/en/reading.html' | relative_url }}">written chart reading details</a> or <a href="mailto:{{ settings.contact.email | escape }}">email Lucia</a>.</p>
+    </div>
+  </section>
+
+  <section id="reading-path" class="en-guide-section" aria-labelledby="paths-title">
+    <p class="eyebrow">Choose your pace</p>
+    <h2 id="paths-title">Two reading paths in English</h2>
+    <div class="en-path-grid">
+      {% for path in guide.paths %}{% assign chapters = site.en_articles | where: 'series', path.series | sort: 'seriesOrder' %}
+      <article class="en-path-card">
+        <h3>{{ path.title }}</h3><p>{{ path.description }}</p>
+        <ol>{% for chapter in chapters %}<li><a href="{{ chapter.url | relative_url }}">{{ chapter.title | escape }}</a></li>{% endfor %}</ol>
+      </article>{% endfor %}
+    </div>
+    <p><a class="en-text-link" href="{{ '/en/articles.html' | relative_url }}">Browse all English articles</a></p>
+  </section>
+
+  <section id="key-terms" class="en-guide-section" aria-labelledby="terms-title">
+    <p class="eyebrow">Keep this reference handy</p>
+    <h2 id="terms-title">Key terms you will meet</h2>
+    <dl class="en-key-terms">
+      {% for item in guide.terms %}<div id="{{ item.id }}"><dt>{{ item.title }} <span lang="zh-Hant">{{ item.chinese }}</span></dt><dd>{{ item.body }}</dd></div>{% endfor %}
+    </dl>
+    <p><a href="{{ '/en/articles/threads-071/' | relative_url }}">Read more about stars and core qualities</a></p>
+  </section>
+
+  <details id="palaces" class="en-glossary-group">
+    <summary>The twelve palaces <span>宮位</span></summary>
+    <div class="en-glossary-content">
+      <p>Use these short descriptions as a first reference. Each palace has further meanings and connections that the articles develop in more detail.</p>
+      <dl class="en-palace-list">{% for palace in guide.palaces %}<div><dt><span lang="zh-Hant">{{ palace.chinese }}</span><strong>{{ terms[palace.key] }}</strong></dt><dd>{{ palace.body }}</dd></div>{% endfor %}</dl>
+      <p><a href="{{ '/en/articles/threads-074/' | relative_url }}">Read the introduction to the palace system</a></p>
+    </div>
+  </details>
+
+  <details id="star-names" class="en-glossary-group">
+    <summary>The fourteen major stars <span>主星</span></summary>
+    <div class="en-glossary-content">
+      <p>These are the English labels used on this site. The pinyin and Chinese names help you identify the same star across articles and charts. Charts contain other stars as well.</p>
+      <div class="en-table-wrap"><table class="en-star-table"><thead><tr><th scope="col">Star</th><th scope="col">Pinyin</th><th scope="col">English label</th></tr></thead><tbody>
+        {% for star in guide.stars %}<tr><td lang="zh-Hant">{{ star.chinese }}</td><td>{{ star.pinyin }}</td><td>{{ terms[star.key] }}</td></tr>{% endfor %}
+      </tbody></table></div>
+    </div>
+  </details>
+
+  <details id="four-transformations" class="en-glossary-group" open>
+    <summary>The Four Transformations <span>四化</span></summary>
+    <div class="en-glossary-content">
+      <p>Four named changes applied to stars at different chart levels. They are separate from a star's core quality, and their expression depends on the star, palace and time layer.</p>
+      <dl class="en-transformation-list">{% for item in guide.transformations %}<div><dt>{{ item.name }} <span lang="zh-Hant">{{ item.chinese }}</span><small>{{ item.label }}</small></dt><dd>{{ item.body }}</dd></div>{% endfor %}</dl>
+    </div>
+  </details>
+
+  <details id="opposite-palaces" class="en-glossary-group">
+    <summary>Opposite palaces and the six axes <span>對宮線</span></summary>
+    <div class="en-glossary-content">
+      <p>Every palace is read with its opposite. The opposite palace helps explain how the original palace's concerns are expressed, how they are pursued or fulfilled, and the thinking and motivation behind them.</p>
+      <p>The articles often shorten the names of these pairs. For example, “Parents–Body” means the Palace of Parents and Elders together with the Palace of Body and Health.</p>
+      <dl class="en-axis-list">{% for axis in guide.axes %}<div><dt>{{ axis.label }}</dt><dd>{{ terms[axis.first] }} <span aria-hidden="true">↔</span> {{ terms[axis.second] }}</dd></div>{% endfor %}</dl>
+      <p><a href="{{ '/en/articles/threads-192/' | relative_url }}">Read Self and Outer World as two sides of one whole</a></p>
+    </div>
+  </details>
+
+  <section class="en-guide-section en-next-step" aria-labelledby="next-title">
+    <p class="eyebrow">Your next step</p>
+    <h2 id="next-title">Keep learning, or explore a personal question</h2>
+    <p>Return to the reading paths, explore articles by topic, or see how a written chart reading works.</p>
+    <div class="hero-ctas"><a class="btn btn-primary" href="{{ '/en/articles.html' | relative_url }}">Explore English articles</a><a class="btn btn-ghost" href="{{ '/en/reading.html' | relative_url }}">About written chart readings</a></div>
+    <p><a href="mailto:{{ settings.contact.email | escape }}">Email Lucia</a></p>
+  </section>
+</div>
