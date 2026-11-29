@@ -17,7 +17,7 @@ Only when the march of environment and time interacts with your own personality,
 
 Judging signs requires overlaying charts:
 •	The natal chart: inborn personality, talents, core tendencies.
-•	The ten-year chart: the life energy you've accumulated along the way and the shifts in your values, also shaped by the long-term environment; signs appear as the two stir against each other.
+•	The ten-year chart: the life energy you've accumulated along the way and the shifts in your values, also shaped by the long-term environment; signs appear through the interaction between the two.
 •	The third overlaid chart: you can use the minor-period chart (xiao xian) or the annual chart.
 
 I'm used to using the annual chart myself, because it better reflects changes in the outside environment: the currents of the times, the market, the hidden forces of people's hearts.

@@ -25,7 +25,7 @@ So when he saw Tanjiro kneeling and begging, he rebuked him angrily:
 "Don't let others hold the power of life and death over you! Don't kneel and beg so pitifully!"
 
 At the same time, in his heart he encouraged Tanjiro:
-"Don't cry, don't despair. Be angry! Unforgivable anger is the unshakable driving force that will push you forward."
+"Don't cry, don't despair. Be angry! Anger at what you cannot forgive is the unshakable driving force that will push you forward."
 
 ║ Impostor syndrome
 Giyu's state of mind is actually a portrait of impostor syndrome:
@@ -71,6 +71,5 @@ Turn self-doubt into strength, and unease into the driving force to move forward
 <div class="post-video-list">
 
 <video controls preload="metadata" playsinline src="/assets/media/threads/18055845275148540.mp4">Your browser does not support video playback.</video>
-<p class="lang-tag">Video content in Chinese.</p>
 
 </div>

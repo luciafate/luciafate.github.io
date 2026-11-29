@@ -84,6 +84,6 @@ It's whether you're ready.
 Further reading:
 1\.	The money personalities of the 14 major stars: [Destined to Be Broke? Can the Chart Show It? Just Keep Buying + Zi Wei Dou Shu Teach You How to Really Get Rich]({{ '/en/articles/threads-080/' | relative_url }})
 
-2\.	Ways to boost your luck with the 14 major stars [5 secrets to having good luck ① to ⑥] (in Chinese): <https://pse.is/8vf9b7>
+2\.	Ways to boost your luck with the 14 major stars: [Five Secrets to Having Good Luck ① to ⑥]({{ '/en/articles/threads-127/' | relative_url }})
 
 What's piled up in the east-northeast corner of your home right now? Be honest...

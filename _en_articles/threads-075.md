@@ -14,19 +14,19 @@ translation_status: draft
 ---
 "The day my contract was terminated, I got in a taxi home and couldn't stop crying. Only in that moment did I truly feel it: working hard doesn't necessarily make your dreams come true."
 
-Now, with the huge success of the demon-hunter girl group's "Golden," EJAE spoke in an interview about that wound in her heart
+Now, with the huge success of "Golden" from KPop Demon Hunters, EJAE spoke in an interview about that wound in her heart
 She had been a trainee at SM Entertainment for a full 11 years
 Her contemporaries, Super Junior, Girls' Generation, SHINee, f(x), stepped onto the stage one after another, while she kept waiting behind the scenes. Practicing late into the night every day, longing, frustrated, then gritting her teeth and holding on again
 
 After 11 years, what she got was one word: "terminated." During that time she woke up crying every day and cried herself to sleep
-Toward idols, toward K-pop, toward herself, she was full of shadows and resentment
+Toward idols, toward K-pop, toward herself, she was haunted by painful memories and resentment
 After the pain, she chose to start over: "If I love music, then I'll create it in another way"
 
 She started writing songs.
 She wrote Red Velvet's lead single, "Psycho."
 Her life opened up again.
 
-EJAE is what most people really look like: you can pour in enormous effort and still get no result,
+EJAE's experience reflects what life is really like for most people: you can pour in enormous effort and still get no result,
 but a single change of direction may carry you, by fate, to the right stage.
 
 Success is more like a probabilistic event, requiring long-term trial and error and a change of arena
@@ -75,7 +75,7 @@ When fortune reaches:
 The old books say: "When the period meets Ke, Quan and Lu, high rank and distinction arrive."
 When fortune comes, wealth and rank can be expected.
 If the three directions also get Wen Chang and Wen Qu, Zuo Fu and You Bi shining on them → even more esteem
-(If Wen Chang and Wen Qu are in the opposite palace and can't borrow the major stars, it's hard to form double Lu and double Quan)
+(With Wen Chang/Wen Qu in the opposite palace, the major stars cannot be borrowed, making it hard to form double Lu and double Quan)
 
 For people with the Wu Tan pattern, the first half of life is the tempering, and the second half is the stage.
 It's not that they can't take off; it's that the time hasn't come.

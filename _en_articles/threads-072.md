@@ -1,13 +1,13 @@
 ---
 layout: en-article
 lang: en
-title: "See at a Glance How Deep Someone's Schemes Run: First Find Which Palace Their Chancellor Star Is In"
+title: "See at a Glance How Calculating Someone Is: First Find Which Palace Their Chancellor (Tian Fu) Star Is In"
 zh_url: /articles/threads-072/
 permalink: /en/articles/threads-072/
 date: 2025-11-04 03:25:00 +0800
 category: learn
 image: ""
-imageAlt: "See at a glance how deep someone's schemes run: first find their Chancellor star"
+imageAlt: "See at a glance how calculating someone is: first find their Chancellor (Tian Fu) star"
 excerpt: "The Chancellor (Tian Fu) = controlling resources, strategic planning, keeping things inside and laying plans slowly. Unlike the Emperor (Zi Wei), where \"just give him…"
 readingTime: 4
 translation_status: draft
@@ -42,7 +42,7 @@ they'll instantly turn on even their own family, with only one thought in mind: 
 If you find your Chancellor star is in the Palace of Friends and Associates (peers, the people you befriend),
 or your clients', friends' or colleagues' Chancellor star is in the Palace of Friends and Associates of their chart,
 
-you may think they're scheming, but you need to know what's in their hearts:
+you may think they're calculating, but you need to know what's in their hearts:
 1\. They don't fall out with people easily, but in their hearts they "grade and sort" their friends (friends are sorted by function)
 "Sorting by value" isn't snobbery; everyone sorts differently! (Is there a "heart-to-heart group"??)
 
@@ -50,7 +50,7 @@ you may think they're scheming, but you need to know what's in their hearts:
 They'll be very good to you, but it isn't free: you must have something they value too
 
 3\. Just look at which combination is in the opposite palace (the Palace of Siblings), and you'll know which kind of "bubble" they want to get close to:
-the combination in the opposite palace → the people they want to associate with inside, and the image they want to show in their circle of friends
+the combination in the opposite palace → the people they inwardly want to associate with, and the image they want to show in their circle of friends
 Zi Wei–Qi Sha → people with standing and status → the image they want to show in their circle: "I carry weight"
 Lian Zhen–Qi Sha → strong people / tough characters / influential figures (including on both sides of the law) → the image they want to show in their circle: "I'm a big shot too"
 Wu Qu–Qi Sha → people with money, resources and real strength → the image they want to show in their circle: "I'm worth investing in"

@@ -27,7 +27,7 @@ Musk's efficiency doesn't come from multitasking, but from "sequential task proc
 1.	Make a list and pick out the key tasks: decide the priorities before the day begins.
 2.	Lock tasks into timeboxes: set clear start and end times.
 3.	Focus on execution: within a timebox, do only one thing.
-4.	Don't aim for perfection: aim to finish, avoiding inner drain and procrastination.
+4.	Don't aim for perfection: aim to finish, avoiding mental exhaustion and procrastination.
 
 3\. Why timeboxing works: the science behind it
 •	Parkinson's Law: work expands to fill the time available → a time limit raises focus.
@@ -116,7 +116,7 @@ it's the star that governs organizing and expressing thought.
 In each person's natal chart, Wen Chang falls in a different Earthly Branch position,
 and only the spatial direction corresponding to that branch fits your personal chart:
 your own personal "Wen Chang position,"
-because in this space you can better bring out Wen Chang's qualities: clear thinking, rationality, good at summarizing and organizing
+because in this space you can better bring out Wen Chang's qualities: clear thinking, rationality, and skill in summarizing and organizing
 
 10\. Conditions for use
 1.	The state of the Wen Chang position:

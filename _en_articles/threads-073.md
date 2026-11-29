@@ -8,12 +8,12 @@ date: 2025-11-02 19:50:00 +0800
 category: fate
 image: ""
 imageAlt: "House hunting: Zi Wei Dou Shu can even help you find a rental"
-excerpt: "The conclusion first: using Zi Wei Dou Shu, I found [an older apartment right by a university · 3 bedrooms, 2 living rooms, 2 bathrooms · NT$20K a month · with a parking…"
+excerpt: "The conclusion first: using Zi Wei Dou Shu, I found [an older apartment right by a university · 3 bedrooms, 2 living/dining areas, 2 bathrooms · NT$20K a month · with a parking…"
 readingTime: 5
 translation_status: draft
 ---
 The conclusion first:
-using Zi Wei Dou Shu, I found [an older apartment right by a university · 3 bedrooms, 2 living rooms, 2 bathrooms · NT$20K a month · with a parking space], and the landlady's mother "handpicked" me, insisted on taking only one month's deposit from me, and was willing to wait a month for me to move in.
+using Zi Wei Dou Shu, I found [an older apartment right by a university · 3 bedrooms, 2 living/dining areas, 2 bathrooms · NT$20K a month · with a parking space], and the landlady's mother "handpicked" me, insisted on taking only one month's deposit from me, and was willing to wait a month for me to move in.
 This is about as hard as "meeting a man who's both handsome and good."
 
 01 | Getting started: house hunting until I questioned my life
@@ -31,7 +31,7 @@ At lunch I suddenly realized something: "This year I clearly have signs of movin
 ✅ The annual Self–Outer World and Children–Home axes overlapping the Four Horse positions → signs of change and rushing around
 ✅ The annual Children–Home axis overlapping the ten-year Partnership–Daily Focus axis → the change has to do with a female benefactor at work; the palace has Tian Yue → "a female elder / senior colleague"
 
-I immediately posted in my work friends' group chat, to "answer the signs in my chart" → asking my senior female colleagues for help.
+I immediately posted in my work friends' group chat, to "act on the signs in my chart" → asking my senior female colleagues for help.
 (If I hadn't taken this step, nothing after it would have happened)
 
 As soon as they heard, everyone started asking around & searching online, and right away they sent me a listing.
@@ -72,5 +72,4 @@ Zi Wei Dou Shu isn't mysticism; it's a really powerful tool. Fun, right!
 <!-- MEDIA-EMBED-2026-07-26 -->
 <div class="post-local-video">
   <video controls preload="metadata" playsinline src="{{ '/assets/media/threads/18008731088805901.mp4' | relative_url }}">Your browser does not support video playback.</video>
-  <p class="lang-tag">Video content in Chinese.</p>
 </div>

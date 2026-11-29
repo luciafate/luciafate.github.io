@@ -23,7 +23,7 @@ Some people succeed the first time, while others try for many years with no news
 
 Zi Wei Dou Shu can actually offer some clues
 ① Whether you want a child: look at your "drive to have a child"
-If a star on the Children–Home axis in the timing charts (especially the Palace of Children and Creation) takes Hua Ji, the Ji represents "a gap" → the longing for a child that hopes to be filled; the drive to have a child is usually stronger at this time.
+If a star on the Children–Home axis in the timing charts (especially the Palace of Children and Creation) takes Hua Ji, the Ji represents "a gap" → a longing for a child, a gap they hope to fill; the drive to have a child is usually stronger at this time.
 
 ② Whether you can get pregnant: look at your "peach blossom energy"
 To have a baby, you need someone to make the baby with you! A dry sex life bears no fruit!
@@ -48,6 +48,5 @@ whether there are signs of pregnancy will be crystal clear.
 <div class="post-video-list">
 
 <video controls preload="metadata" playsinline src="/assets/media/threads/threads-112-fixed.mp4">Your browser does not support video playback.</video>
-<p class="lang-tag">Video content in Chinese.</p>
 
 </div>

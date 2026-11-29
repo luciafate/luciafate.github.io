@@ -25,7 +25,7 @@ If the URL looks at all strange, don't click
 [The scam's tactics]
 ✔ imitating the way official emails are written
 ✔ reminding you that you "haven't set up an account to receive your prize"
-✔ no longer tricking you into entering credit card details, but phishing by having you set up "carrier linking"
+✔ no longer tricking you into entering credit card details, but phishing by having you set up "invoice carrier linking"
 
 [Does the government send prize notifications?]
 Only if you used your "mobile barcode" or a linked carrier when you made the purchase
@@ -51,5 +51,4 @@ What's the most outrageous scam you've ever come across? Was your chart overflow
   </a>
 </blockquote>
 <script async src="https://www.threads.com/embed.js"></script>
-<p class="lang-tag">Video content in Chinese.</p>
 </div>
