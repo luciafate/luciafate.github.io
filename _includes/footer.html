@@ -12,6 +12,7 @@
         {% endfor %}<li><a href="{{ s.social.threads }}" target="_blank" rel="noopener">Threads{{ t.social_suffix }}</a></li>
         <li><a href="{{ s.social.instagram }}" target="_blank" rel="noopener">Instagram{{ t.social_suffix }}</a></li>
         <li><a href="{{ s.line.add_friend_url }}" target="_blank" rel="noopener">LINE {{ s.line.official_id }}</a></li>
+        {% if s.contact.email %}<li class="email-contact"><a href="mailto:{{ s.contact.email | escape }}">{{ t.email_contact_label }}</a></li>{% endif %}
       </ul>
     </div>
     <p class="foot-copy">© 2026 {{ b.name }}.{{ t.copyright_tail }}</p>

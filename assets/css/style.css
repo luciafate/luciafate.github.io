@@ -779,3 +779,9 @@ footer{border-top:1px solid var(--line); padding:48px 0 60px;}
 .step-list .step-sublist li::before{content:none; display:none;}
 .post-body .translation-note{margin-top:40px; padding:14px 18px; border-radius:12px; background:var(--teal-pale); font-size:.88rem; line-height:1.7;}
 .post-body .lang-tag{display:block; margin-top:6px;}
+
+/* Contact alternatives */
+.contact-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;}
+.email-contact{overflow-wrap:anywhere;}
+.line-btn-group .email-contact{max-width:100%;margin:0;text-align:center;font-size:1rem;line-height:1.6;}
+.line-btn-group .email-contact a{color:var(--teal-bright);text-decoration:underline;text-underline-offset:.2em;}

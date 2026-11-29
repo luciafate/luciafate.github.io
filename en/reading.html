@@ -33,7 +33,10 @@ description: "A one-on-one written Imperial Astrology (Zi Wei Dou Shu) chart rea
       <ul class="reading-points">
         {% for p in e.reading.points %}<li>{{ p }}</li>{% endfor %}
       </ul>
-      <a href="{{ s.line.add_friend_url }}" class="btn btn-primary" target="_blank" rel="noopener">{{ e.line.reading_btn_text }}</a>
+      <div class="contact-actions">
+        <a href="{{ s.line.add_friend_url }}" class="btn btn-primary" target="_blank" rel="noopener">{{ e.line.reading_btn_text }}</a>
+        {% if s.contact.email %}<a href="mailto:{{ s.contact.email | escape }}" class="btn btn-ghost email-contact">{{ site.data.i18n.en.email_btn_text }}</a>{% endif %}
+      </div>
     </div>
 
     <div class="fee-block">
