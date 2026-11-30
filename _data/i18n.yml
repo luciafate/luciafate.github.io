@@ -27,6 +27,9 @@ zh:
     - url: "/blog.html"
       label: "文章"
       posts: true
+    - url: "/#research"
+      label: "研究"
+      anchor: true
     - url: "/reading.html"
       label: "論命"
     - url: "/search.html"
@@ -42,6 +45,9 @@ zh:
       label: "電子書"
     - url: "/courses.html"
       label: "線上課程"
+    - url: "/#research"
+      label: "研究"
+      anchor: true
     - url: "/reading.html"
       label: "論命"
     - url: "/search.html"

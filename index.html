@@ -57,6 +57,23 @@ title: false
   </section>
 </div>
 
+<div class="wrap" id="research" style="scroll-margin-top:100px">
+  <section class="home-research-section" aria-labelledby="research-heading">
+    <div>
+      <p class="eyebrow">研究邀請・免費五大人格測驗</p>
+      <h2 id="research-heading">只看命盤，能看出你的性格嗎？</h2>
+      <p>我是 Lucia，想比較紫微斗數命盤的性格判讀，與五大人格自評結果有多一致。邀請你用約8分鐘完成50題，當場看五個向度的分數。</p>
+      <p>留下 Email 與出生資料，可免費收到完整報告、50題作答紀錄，並可加收本命盤圖檔（不含解讀）。這是一份繁中自譯試行版；研究仍在進行，不代表命盤預測性格已獲證實。</p>
+    </div>
+    <div class="home-research-action"><a class="btn btn-primary" href="{{ '/bigfive.html' | relative_url }}">免費測驗・參與研究</a><p>不需付款；填出生資料前可先看分數。</p></div>
+  </section>
+</div>
+<style>
+.home-research-section{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:32px;background:var(--teal-pale);border:1px solid var(--line);border-radius:16px;padding:32px;margin-bottom:48px}
+.home-research-section h2{font-size:clamp(24px,3vw,32px)}.home-research-section p{font-size:16px;line-height:1.9}.home-research-action{text-align:center}.home-research-action p{font-size:14px;max-width:22ch;margin:12px auto 0}
+@media(max-width:760px){.home-research-section{grid-template-columns:1fr;padding:24px;gap:16px}.home-research-action .btn{width:100%}.home-research-action p{max-width:none}}
+</style>
+
 <!-- 第一次來：固定三篇推薦，使用 permalink 作為穩定識別 -->
 {% assign pin1 = publishedPosts | where: "permalink", "/articles/threads-005/" | first %}
 {% assign pin2 = publishedPosts | where: "permalink", "/articles/threads-039/" | first %}
