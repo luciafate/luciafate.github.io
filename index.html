@@ -15,8 +15,7 @@ title: false
   <p class="lead">沒學過，先看免費影片；想深入理解星曜與宮位，從電子書開始。</p>
   <div class="hero-ctas">
     <a href="{{ '/ebook.html' | relative_url }}" class="btn btn-primary">試讀電子書</a>
-    <a href="{{ '/courses.html' | relative_url }}#lesson-1" class="btn btn-ghost">免費看課程</a>
-    <a href="{{ '/videos.html' | relative_url }}#year-2027" class="btn btn-ghost">看 2027 流年影片</a>
+    <a href="{{ '/videos.html' | relative_url }}" class="btn btn-ghost">免費看影片</a>
   </div>
 </div>
 
@@ -39,21 +38,20 @@ title: false
     </article>
 
     <article class="home-course-panel" id="course">
-      <p class="eyebrow">公開免費影片・最新三課</p>
-      <h2>免費學紫微斗數</h2>
-      <p class="home-series-name">輕鬆入門紫微斗數</p>
-      <p class="home-panel-intro">沒學過也沒關係，每集幾分鐘，從生活出發，一步一步認識命盤。</p>
-      {% assign beginner_lessons = site.data['beginner-course'] | sort: "order" | reverse %}
+      <p class="eyebrow">公開免費影片・最新三支</p>
+      <h2>免費看影片</h2>
+      <p class="home-series-name">入門課程・流年趨勢</p>
+      <p class="home-panel-intro">想學命盤基礎，或看看 2027 年的人脈經營方式？從你感興趣的影片開始。</p>
       <ol class="home-course-list">
-        {% for lesson in beginner_lessons limit:3 %}
-        <li><a href="{{ '/courses.html' | relative_url }}#lesson-{{ lesson.order }}">
-          <span class="home-course-number">第 {{ lesson.order }} 課</span>
-          <span>{{ lesson.title | escape }}</span><span aria-hidden="true">↗</span>
+        {% for video in site.data['home-videos'] limit:3 %}
+        <li><a href="{{ video.url | relative_url }}{{ video.fragment }}">
+          <span class="home-course-number">{{ video.series | escape }}</span>
+          <span>{{ video.title | escape }}</span><span aria-hidden="true">↗</span>
         </a></li>
         {% endfor %}
       </ol>
       <p class="home-course-note">不需登入或加入 LINE，即可觀看。<br><a href="{{ '/courses.html' | relative_url }}#lesson-1" class="home-book-preview">第一次看？從第一課開始 →</a></p>
-      <a href="{{ '/courses.html' | relative_url }}" class="btn btn-primary home-panel-button">查看全部課程</a>
+      <a href="{{ '/videos.html' | relative_url }}" class="btn btn-primary home-panel-button">選擇影片系列</a>
     </article>
   </section>
 </div>
