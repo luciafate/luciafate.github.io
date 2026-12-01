@@ -24,6 +24,8 @@ zh:
       label: "電子書"
     - url: "/courses.html"
       label: "免費學紫微斗數"
+    - url: "/videos.html"
+      label: "影片"
     - url: "/blog.html"
       label: "文章"
       posts: true
@@ -45,6 +47,8 @@ zh:
       label: "電子書"
     - url: "/courses.html"
       label: "線上課程"
+    - url: "/videos.html"
+      label: "影片"
     - url: "/#research"
       label: "研究"
       anchor: true

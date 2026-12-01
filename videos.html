@@ -1,0 +1,51 @@
+---
+lang: zh
+layout: default
+permalink: /videos.html
+title: 影片專區
+description: Lucia 紫微斗數影片專區：免費入門課程與 2027 流年趨勢分析系列。
+---
+{% assign year_videos = site.data['video-series-2027'] | sort: 'order' %}
+<div class="wrap">
+  <div class="page-header video-hub-header">
+    <p class="eyebrow">Lucia 紫微斗數・影片專區</p>
+    <h1>影片專區</h1>
+    <p>從免費入門到流年趨勢，依照你現在想了解的主題觀看。</p>
+  </div>
+  <nav class="video-hub-categories" aria-label="影片系列">
+    <a href="#year-2027">2027 流年趨勢分析</a>
+    <a href="{{ '/courses.html' | relative_url }}">輕鬆入門紫微斗數</a>
+  </nav>
+
+  <section class="video-hub-section" id="year-2027" aria-labelledby="year-2027-title">
+    <p class="eyebrow">2027 丁未年・流年趨勢分析</p>
+    <h2 id="year-2027-title">2027 業績暴增篇</h2>
+    <p class="video-hub-lead">2027想增加客戶、提升業績、擴大團隊，你該把時間與資源投入哪些人脈？</p>
+    <p class="video-hub-guide">打開你的紫微斗數命盤，找到「未」那一格，再依裡面的主星選擇影片。</p>
+    <div class="video-hub-list">
+      {% for video in year_videos %}
+      <article class="beginner-lesson-card video-hub-card" id="2027-episode-{{ video.order }}">
+        <div class="beginner-lesson-copy">
+          <p class="beginner-lesson-kicker">第 {{ video.order }} 集・流年命宮 {{ video.stars | escape }}</p>
+          <h3>{{ video.title | escape }}</h3>
+          <p>{{ video.introduction | escape }}</p>
+          <p>{{ video.audience | escape }}</p>
+          <p>{{ video.summary | escape }}</p>
+          <a href="{{ video.youtube_url }}" class="beginner-youtube-link" target="_blank" rel="noopener noreferrer">在 YouTube 觀看 ↗</a>
+        </div>
+        <div class="beginner-video-frame">
+          <iframe src="https://www.youtube-nocookie.com/embed/{{ video.youtube_id }}?playsinline=1&amp;autoplay=0" title="{{ video.title | escape }}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+    <p class="video-hub-note">本集說明兩種流年命盤的基本趨勢；個人分析仍需綜合本命盤、十年大限與流年盤，並考量實際環境與行動。</p>
+  </section>
+
+  <section class="video-hub-section video-hub-course" aria-labelledby="video-course-title">
+    <p class="eyebrow">公開免費課程</p>
+    <h2 id="video-course-title">輕鬆入門紫微斗數</h2>
+    <p>沒學過紫微斗數，也可以從這裡開始。影片公開免費觀看，不需要登入或加入 LINE。</p>
+    <a href="{{ '/courses.html' | relative_url }}" class="btn btn-primary">查看全部課程</a>
+  </section>
+</div>
