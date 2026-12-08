@@ -1,5 +1,9 @@
 # 首頁固定只顯示前三筆；每次有新影片上架，將新片放最前面，移除最舊的一筆。
 - series: "2027 流年"
+  title: "教你2027年業績暴增篇② 業務，老闆必看！｜流年命宮天府、廉貞七殺"
+  url: "/videos.html"
+  fragment: "#2027-episode-2"
+- series: "2027 流年"
   title: "教你2027年業績暴增篇① 業務，老闆必看！｜流年命宮天梁、天機"
   url: "/videos.html"
   fragment: "#2027-episode-1"
@@ -7,7 +11,3 @@
   title: "命盤裡沒有主星，怎麼辦？空宮借星一次搞懂"
   url: "/courses.html"
   fragment: "#lesson-10"
-- series: "入門第 9 課"
-  title: "一個宮位住兩顆主星，難道我有雙重人格？"
-  url: "/courses.html"
-  fragment: "#lesson-9"
